@@ -1,29 +1,6 @@
-# 📚 Book Catalog API
+# Book Catalog API
 
 A RESTful API for managing a book catalog with JWT-based authentication, built with Node.js, Express, and MongoDB.
-
-## 🚀 Setup & Installation
-
-### 1. Clone and Install
-```bash
-git clone <your-repo-url>
-cd backend-module
-npm install
-```
-
-### 2. Configure Environment
-```bash
-cp .env.example .env
-# Fill in your MONGO_URI and JWT_SECRET
-```
-
-### 3. Run the Server
-```bash
-npm run dev    # Development (nodemon)
-npm start      # Production
-```
-
----
 
 ## 📁 Folder Structure
 ```
@@ -77,42 +54,6 @@ backend-module/
 | PUT | `/api/books/:id` | ✅ | Update a book |
 | DELETE | `/api/books/:id` | ✅ | Delete a book |
 
----
-
-## 🧪 Postman Testing Flow
-
-**Step 1 – Register**
-```json
-POST /api/users/register
-{
-  "name": "John Doe",
-  "email": "john@example.com",
-  "password": "Password123"
-}
-```
-
-**Step 2 – Login (copy the token from response)**
-```json
-POST /api/users/login
-{
-  "email": "john@example.com",
-  "password": "Password123"
-}
-```
-
-**Step 3 – Create Book (use token in Authorization header)**
-```
-Authorization: Bearer <your_token>
-
-POST /api/books
-{
-  "title": "Atomic Habits",
-  "author": "James Clear",
-  "genre": "Self-Help",
-  "price": 499,
-  "inStock": true
-}
-```
 
 ---
 
